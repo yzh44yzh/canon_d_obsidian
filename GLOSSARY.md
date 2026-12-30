@@ -7,6 +7,18 @@ Learners practice cards from Markdown notes in an Obsidian vault.
 **Deck**:
 A collection of cards supplied by one Markdown note.
 
+**Deck folder**:
+The folder chosen as the starting point for deck discovery, including all its
+subfolders. The vault root can serve as the deck folder.
+
+**Deck candidate**:
+A Markdown note in the deck folder. A candidate is selectable if it can be read,
+passes validation and contains at least one card.
+
+**Deck selection**:
+The individual decks a learner has chosen on one device. A temporarily invalid
+deck stays in the selection but cannot participate until it becomes valid again.
+
 **Card**:
 A learning item with a hierarchical heading and a body containing reading material,
 hidden answers, or both.
@@ -33,6 +45,10 @@ An optional round covering every card missed in the preceding round, with all an
 
 **Practice**:
 A run of learning from one or more decks, including the initial round and any retry rounds.
+
+**Practice snapshot**:
+The fixed card content captured when practice starts. The initial round and
+all retries use the same snapshot even if the source notes change.
 
 **Global limit**:
 The maximum number of cards in the initial round across all selected decks combined.
